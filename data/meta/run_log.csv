@@ -334,3 +334,11 @@
 2026-11-30 02:52:44,daily,glofas,ok,28,0.8,
 2026-11-30 02:52:45,daily,typhoon,ok,35,1.1,
 2026-11-30 02:52:45,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
+2026-11-30 14:45:37,daily,gz_tide,ok,360,4.8,
+2026-11-30 14:45:39,daily,gz_highlow,ok,48,1.8,
+2026-11-30 14:45:58,daily,t148,ok,0,19.5,
+2026-11-30 14:46:05,daily,zjhy,ok,15,7.1,
+2026-11-30 14:46:06,daily,weather,ok,216,0.1,
+2026-11-30 14:46:07,daily,glofas,ok,28,1.5,
+2026-11-30 14:46:08,daily,typhoon,ok,35,0.8,
+2026-11-30 14:46:08,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"

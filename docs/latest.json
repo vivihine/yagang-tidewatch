@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-30 02:52:45",
+  "run_at": "2026-11-30 14:46:08",
   "status": {
     "gz_tide": "ok",
     "gz_highlow": "ok",
@@ -15,75 +15,75 @@
       "source": "g_hyyb_gz_grid",
       "station_code": "GZ074",
       "station_name": "中大码头",
-      "run_time": "2026-11-27 14:45",
+      "run_time": "2026-11-28 03:38",
       "lead_h": "60",
-      "valid_time": "2026-11-30 02:00:00",
-      "astro_cm": "45",
-      "total_cm": "70",
-      "surge_cm": "25",
-      "dist_to_warning_cm": "-110",
+      "valid_time": "2026-11-30 14:00:00",
+      "astro_cm": "-98",
+      "total_cm": "-78",
+      "surge_cm": "20",
+      "dist_to_warning_cm": "-258",
       "dist_to_dike_cm": "无",
-      "fetched_at": "2026-11-27 14:45:24",
+      "fetched_at": "2026-11-28 03:38:28",
       "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/OperationalForecast/Tide/station_points_form.php?dykedem=335&sserial=73&station=GZ074&stationc=%E4%B8%AD%E5%A4%A7%E7%A0%81%E5%A4%B4&zj=10&warning=180&tide_file=gz"
     },
     {
       "source": "g_hyyb_gz_grid",
       "station_code": "GZ082",
       "station_name": "南石头",
-      "run_time": "2026-11-27 14:45",
+      "run_time": "2026-11-28 03:38",
       "lead_h": "60",
-      "valid_time": "2026-11-30 02:00:00",
-      "astro_cm": "37",
-      "total_cm": "62",
-      "surge_cm": "25",
-      "dist_to_warning_cm": "-118",
+      "valid_time": "2026-11-30 14:00:00",
+      "astro_cm": "-90",
+      "total_cm": "-70",
+      "surge_cm": "20",
+      "dist_to_warning_cm": "-250",
       "dist_to_dike_cm": "无",
-      "fetched_at": "2026-11-27 14:45:24",
+      "fetched_at": "2026-11-28 03:38:28",
       "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/OperationalForecast/Tide/station_points_form.php?dykedem=335&sserial=81&station=GZ082&stationc=%E5%8D%97%E7%9F%B3%E5%A4%B4&zj=10&warning=180&tide_file=gz"
     },
     {
       "source": "g_hyyb_gz_grid",
       "station_code": "GZ079",
       "station_name": "广州38",
-      "run_time": "2026-11-27 14:45",
+      "run_time": "2026-11-28 03:38",
       "lead_h": "60",
-      "valid_time": "2026-11-30 02:00:00",
-      "astro_cm": "33",
-      "total_cm": "58",
-      "surge_cm": "25",
-      "dist_to_warning_cm": "-122",
+      "valid_time": "2026-11-30 14:00:00",
+      "astro_cm": "-93",
+      "total_cm": "-72",
+      "surge_cm": "21",
+      "dist_to_warning_cm": "-252",
       "dist_to_dike_cm": "无",
-      "fetched_at": "2026-11-27 14:45:24",
+      "fetched_at": "2026-11-28 03:38:28",
       "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/OperationalForecast/Tide/station_points_form.php?dykedem=335&sserial=78&station=GZ079&stationc=%E5%B9%BF%E5%B7%9E38&zj=10&warning=180&tide_file=gz"
     },
     {
       "source": "g_hyyb_gz_grid",
       "station_code": "GZ080",
       "station_name": "广州39",
-      "run_time": "2026-11-27 14:45",
+      "run_time": "2026-11-28 03:38",
       "lead_h": "60",
-      "valid_time": "2026-11-30 02:00:00",
-      "astro_cm": "33",
-      "total_cm": "58",
-      "surge_cm": "25",
-      "dist_to_warning_cm": "-122",
+      "valid_time": "2026-11-30 14:00:00",
+      "astro_cm": "-89",
+      "total_cm": "-68",
+      "surge_cm": "21",
+      "dist_to_warning_cm": "-248",
       "dist_to_dike_cm": "无",
-      "fetched_at": "2026-11-27 14:45:24",
+      "fetched_at": "2026-11-28 03:38:28",
       "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/OperationalForecast/Tide/station_points_form.php?dykedem=335&sserial=79&station=GZ080&stationc=%E5%B9%BF%E5%B7%9E39&zj=10&warning=180&tide_file=gz"
     },
     {
       "source": "g_hyyb_gz_grid",
       "station_code": "GZ083",
       "station_name": "广州41",
-      "run_time": "2026-11-27 14:45",
+      "run_time": "2026-11-28 03:38",
       "lead_h": "60",
-      "valid_time": "2026-11-30 02:00:00",
-      "astro_cm": "38",
-      "total_cm": "63",
-      "surge_cm": "25",
-      "dist_to_warning_cm": "-117",
+      "valid_time": "2026-11-30 14:00:00",
+      "astro_cm": "-90",
+      "total_cm": "-70",
+      "surge_cm": "20",
+      "dist_to_warning_cm": "-250",
       "dist_to_dike_cm": "无",
-      "fetched_at": "2026-11-27 14:45:24",
+      "fetched_at": "2026-11-28 03:38:28",
       "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/OperationalForecast/Tide/station_points_form.php?dykedem=335&sserial=82&station=GZ083&stationc=%E5%B9%BF%E5%B7%9E41&zj=10&warning=180&tide_file=gz"
     }
   ],
@@ -92,7 +92,7 @@
       {
         "source": "g_hyyb_gz_highlow",
         "station_name": "南沙",
-        "run_time": "2026-11-30 02:52",
+        "run_time": "2026-11-30 14:45",
         "date": "2026-11-30",
         "high1_time": "08:18",
         "high1_cm": "34",
@@ -102,13 +102,13 @@
         "low1_cm": "-53",
         "low2_time": "15:24",
         "low2_cm": "-73",
-        "fetched_at": "2026-11-30 02:52:13",
+        "fetched_at": "2026-11-30 14:45:37",
         "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/Tide/Zongtai/TideZongtaiStation2.php?stationC=%E5%8D%97%E6%B2%99&stationE=NANSHA&WarningLevel=/&DatumLevel=%E7%8F%A0%E5%9F%BA&Zhujiang=0"
       },
       {
         "source": "g_hyyb_gz_highlow",
         "station_name": "南沙",
-        "run_time": "2026-11-30 02:52",
+        "run_time": "2026-11-30 14:45",
         "date": "2026-12-01",
         "high1_time": "09:28",
         "high1_cm": "41",
@@ -118,13 +118,13 @@
         "low1_cm": "-72",
         "low2_time": "16:00",
         "low2_cm": "-69",
-        "fetched_at": "2026-11-30 02:52:13",
+        "fetched_at": "2026-11-30 14:45:37",
         "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/Tide/Zongtai/TideZongtaiStation2.php?stationC=%E5%8D%97%E6%B2%99&stationE=NANSHA&WarningLevel=/&DatumLevel=%E7%8F%A0%E5%9F%BA&Zhujiang=0"
       },
       {
         "source": "g_hyyb_gz_highlow",
         "station_name": "南沙",
-        "run_time": "2026-11-30 02:52",
+        "run_time": "2026-11-30 14:45",
         "date": "2026-12-02",
         "high1_time": "10:29",
         "high1_cm": "48",
@@ -134,7 +134,7 @@
         "low1_cm": "-85",
         "low2_time": "16:39",
         "low2_cm": "-65",
-        "fetched_at": "2026-11-30 02:52:13",
+        "fetched_at": "2026-11-30 14:45:37",
         "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/Tide/Zongtai/TideZongtaiStation2.php?stationC=%E5%8D%97%E6%B2%99&stationE=NANSHA&WarningLevel=/&DatumLevel=%E7%8F%A0%E5%9F%BA&Zhujiang=0"
       }
     ],
@@ -142,7 +142,7 @@
       {
         "source": "g_hyyb_gz_highlow",
         "station_name": "广州",
-        "run_time": "2026-11-30 02:52",
+        "run_time": "2026-11-30 14:45",
         "date": "2026-11-30",
         "high1_time": "07:46",
         "high1_cm": "219",
@@ -152,13 +152,13 @@
         "low1_cm": "128",
         "low2_time": "14:32",
         "low2_cm": "101",
-        "fetched_at": "2026-11-30 02:52:13",
+        "fetched_at": "2026-11-30 14:45:37",
         "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/Tide/Zongtai/TideZongtaiStation2.php?stationC=%E5%B9%BF%E5%B7%9E&stationE=GUANGZHOU&WarningLevel=/&DatumLevel=%E7%8F%A0%E5%9F%BA&Zhujiang=0"
       },
       {
         "source": "g_hyyb_gz_highlow",
         "station_name": "广州",
-        "run_time": "2026-11-30 02:52",
+        "run_time": "2026-11-30 14:45",
         "date": "2026-12-01",
         "high1_time": "09:08",
         "high1_cm": "225",
@@ -168,13 +168,13 @@
         "low1_cm": "104",
         "low2_time": "15:11",
         "low2_cm": "110",
-        "fetched_at": "2026-11-30 02:52:13",
+        "fetched_at": "2026-11-30 14:45:37",
         "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/Tide/Zongtai/TideZongtaiStation2.php?stationC=%E5%B9%BF%E5%B7%9E&stationE=GUANGZHOU&WarningLevel=/&DatumLevel=%E7%8F%A0%E5%9F%BA&Zhujiang=0"
       },
       {
         "source": "g_hyyb_gz_highlow",
         "station_name": "广州",
-        "run_time": "2026-11-30 02:52",
+        "run_time": "2026-11-30 14:45",
         "date": "2026-12-02",
         "high1_time": "10:12",
         "high1_cm": "230",
@@ -184,7 +184,7 @@
         "low1_cm": "82",
         "low2_time": "15:48",
         "low2_cm": "120",
-        "fetched_at": "2026-11-30 02:52:13",
+        "fetched_at": "2026-11-30 14:45:37",
         "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/Tide/Zongtai/TideZongtaiStation2.php?stationC=%E5%B9%BF%E5%B7%9E&stationE=GUANGZHOU&WarningLevel=/&DatumLevel=%E7%8F%A0%E5%9F%BA&Zhujiang=0"
       }
     ],
@@ -192,7 +192,7 @@
       {
         "source": "g_hyyb_gz_highlow",
         "station_name": "黄埔",
-        "run_time": "2026-11-30 02:52",
+        "run_time": "2026-11-30 14:45",
         "date": "2026-11-30",
         "high1_time": "09:37",
         "high1_cm": "58",
@@ -202,13 +202,13 @@
         "low1_cm": "-78",
         "low2_time": "16:30",
         "low2_cm": "-96",
-        "fetched_at": "2026-11-30 02:52:13",
+        "fetched_at": "2026-11-30 14:45:37",
         "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/Tide/Zongtai/TideZongtaiStation2.php?stationC=%E9%BB%84%E5%9F%94&stationE=HUANGPU&WarningLevel=/&DatumLevel=%E7%8F%A0%E5%9F%BA&Zhujiang=0"
       },
       {
         "source": "g_hyyb_gz_highlow",
         "station_name": "黄埔",
-        "run_time": "2026-11-30 02:52",
+        "run_time": "2026-11-30 14:45",
         "date": "2026-12-01",
         "high1_time": "10:48",
         "high1_cm": "65",
@@ -218,13 +218,13 @@
         "low1_cm": "-101",
         "low2_time": "17:08",
         "low2_cm": "-92",
-        "fetched_at": "2026-11-30 02:52:13",
+        "fetched_at": "2026-11-30 14:45:37",
         "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/Tide/Zongtai/TideZongtaiStation2.php?stationC=%E9%BB%84%E5%9F%94&stationE=HUANGPU&WarningLevel=/&DatumLevel=%E7%8F%A0%E5%9F%BA&Zhujiang=0"
       },
       {
         "source": "g_hyyb_gz_highlow",
         "station_name": "黄埔",
-        "run_time": "2026-11-30 02:52",
+        "run_time": "2026-11-30 14:45",
         "date": "2026-12-02",
         "high1_time": "11:56",
         "high1_cm": "70",
@@ -234,7 +234,7 @@
         "low1_cm": "-118",
         "low2_time": "17:49",
         "low2_cm": "-89",
-        "fetched_at": "2026-11-30 02:52:13",
+        "fetched_at": "2026-11-30 14:45:37",
         "url": "http://g.hyyb.org/systems/HyybTyhoonStormsurge/Tide/Zongtai/TideZongtaiStation2.php?stationC=%E9%BB%84%E5%9F%94&stationE=HUANGPU&WarningLevel=/&DatumLevel=%E7%8F%A0%E5%9F%BA&Zhujiang=0"
       }
     ]
@@ -289,75 +289,75 @@
     }
   },
   "zjhy": {
-    "report_date": "2026-11-27",
+    "report_date": "2026-11-30",
     "rows": [
       {
         "source": "zjhy_daily",
-        "report_date": "2026-11-27",
+        "report_date": "2026-11-30",
         "station": "冯马庙（二）",
-        "time": "11-26 08:00",
-        "level_m": "-0.23",
+        "time": "11-29 08:00",
+        "level_m": "0.07",
         "flow_m3s": "-",
-        "fetched_at": "2026-11-27 14:46:22",
-        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261127_4228606.html"
+        "fetched_at": "2026-11-30 14:46:05",
+        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261130_4228937.html"
       },
       {
         "source": "zjhy_daily",
-        "report_date": "2026-11-27",
+        "report_date": "2026-11-30",
         "station": "大虎（二）",
-        "time": "11-26 08:00",
-        "level_m": "-0.76",
+        "time": "11-29 08:00",
+        "level_m": "-0.30",
         "flow_m3s": "-",
-        "fetched_at": "2026-11-27 14:46:22",
-        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261127_4228606.html"
+        "fetched_at": "2026-11-30 14:46:05",
+        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261130_4228937.html"
       },
       {
         "source": "zjhy_daily",
-        "report_date": "2026-11-27",
+        "report_date": "2026-11-30",
         "station": "天河（二）",
-        "time": "11-26 08:00",
-        "level_m": "0.73",
-        "flow_m3s": "5940",
-        "fetched_at": "2026-11-27 14:46:22",
-        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261127_4228606.html"
+        "time": "11-29 08:00",
+        "level_m": "0.90",
+        "flow_m3s": "5290",
+        "fetched_at": "2026-11-30 14:46:05",
+        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261130_4228937.html"
       },
       {
         "source": "zjhy_daily",
-        "report_date": "2026-11-27",
+        "report_date": "2026-11-30",
         "station": "梧州（四）",
-        "time": "11-27 08:00",
-        "level_m": "2.69",
-        "flow_m3s": "2210",
-        "fetched_at": "2026-11-27 14:46:22",
-        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261127_4228606.html"
+        "time": "11-30 08:00",
+        "level_m": "2.33",
+        "flow_m3s": "1860",
+        "fetched_at": "2026-11-30 14:46:05",
+        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261130_4228937.html"
       },
       {
         "source": "zjhy_daily",
-        "report_date": "2026-11-27",
+        "report_date": "2026-11-30",
         "station": "石角",
-        "time": "11-26 08:00",
-        "level_m": "0.82",
-        "flow_m3s": "680",
-        "fetched_at": "2026-11-27 14:46:22",
-        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261127_4228606.html"
+        "time": "11-30 08:00",
+        "level_m": "1.24",
+        "flow_m3s": "278",
+        "fetched_at": "2026-11-30 14:46:05",
+        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261130_4228937.html"
       },
       {
         "source": "zjhy_daily",
-        "report_date": "2026-11-27",
+        "report_date": "2026-11-30",
         "station": "高要",
-        "time": "11-27 08:00",
-        "level_m": "0.76",
-        "flow_m3s": "4840",
-        "fetched_at": "2026-11-27 14:46:22",
-        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261127_4228606.html"
+        "time": "11-30 08:00",
+        "level_m": "1.12",
+        "flow_m3s": "-1420",
+        "fetched_at": "2026-11-30 14:46:05",
+        "url": "https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202611/t20261130_4228937.html"
       }
     ]
   },
   "weather": {
-    "run_time": "2026-11-30 02:00",
+    "run_time": "2026-11-30 14:00",
     "n": 25,
-    "temp_min": 14.3,
-    "temp_max": 24.9,
+    "temp_min": 16.6,
+    "temp_max": 25.6,
     "precip_sum": 0.0
   }
 }
