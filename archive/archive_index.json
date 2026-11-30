@@ -1,11 +1,11 @@
 {
   "snapshot": {
     "zip": "tidewatch_latest.zip",
-    "date": "2026-11-15",
-    "size_bytes": 32531,
-    "sha256": "1ae98370affe585adbe4134e973ce2af6025b4b7ababca90e299625cba8f23d7",
-    "file_count": 12,
-    "total_rows": 1091,
+    "date": "2026-12-01",
+    "size_bytes": 341316,
+    "sha256": "055f402771273e67a4431ff7c12e96114539ba431ccd2e2670c4f7a5ff4caf13",
+    "file_count": 35,
+    "total_rows": 28119,
     "datasets": [
       "glofas",
       "gz_highlow",
@@ -16,8 +16,9 @@
       "zjhy"
     ],
     "months": [
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
-    "updated_at": "2026-11-15 21:56:39"
+    "updated_at": "2026-12-01 03:45:49"
   }
 }

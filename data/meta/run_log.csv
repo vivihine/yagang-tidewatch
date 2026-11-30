@@ -343,3 +343,12 @@
 2026-11-30 14:46:08,daily,typhoon,ok,35,0.8,
 2026-11-30 14:46:08,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
 2026-11-30 18:45:27,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
+2026-12-01 03:45:01,daily,gz_tide,ok,360,5.4,
+2026-12-01 03:45:03,daily,gz_highlow,ok,48,2.4,
+2026-12-01 03:45:41,daily,t148,ok,28,37.4,
+2026-12-01 03:45:47,daily,zjhy,ok,0,5.8,
+2026-12-01 03:45:47,daily,weather,ok,216,0.1,
+2026-12-01 03:45:48,daily,glofas,ok,28,0.8,
+2026-12-01 03:45:49,daily,typhoon,ok,35,1.5,
+2026-12-01 03:45:49,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
+2026-12-01 03:45:49,snapshot,snapshot,ok,35,,snapshot tidewatch_latest.zip (333.3 KB)
