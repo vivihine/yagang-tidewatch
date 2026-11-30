@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "run_at": "2026-12-01 03:45:49",
+  "run_at": "2026-12-01 07:41:41",
   "task": "daily",
   "status": "ok",
   "results": {
@@ -16,7 +16,7 @@
     },
     "t148": {
       "status": "ok",
-      "rows": 28,
+      "rows": 0,
       "message": ""
     },
     "zjhy": {
@@ -46,8 +46,8 @@
     },
     "snapshot": {
       "status": "ok",
-      "rows": 35,
-      "message": "snapshot tidewatch_latest.zip (333.3 KB)"
+      "rows": 0,
+      "message": "snapshot already refreshed today"
     }
   }
 }
