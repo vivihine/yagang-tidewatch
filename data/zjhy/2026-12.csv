@@ -1,0 +1,16 @@
+﻿source,report_date,station,time,level_m,flow_m3s,fetched_at,url
+zjhy_daily,2026-12-01,冯马庙（二）,12-01 08:00,0.55,-,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,南宁（三）,12-01 08:00,66.86,606,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,大湟江口（二）,12-01 08:00,20.62,1950,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,大虎（二）,12-01 08:00,0.42,-,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,天河（二）,12-01 08:00,0.96,3380,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,太平,12-01 08:00,34.10,24.1,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,对亭,12-01 08:00,71.85,45.0,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,柳州,12-01 08:00,77.61,404,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,梧州（四）,12-01 08:00,2.28,1820,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,武宣,12-01 08:00,60.51,960,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,石角,12-01 08:00,0.94,145,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,贵港,12-01 08:00,31.23,239,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,迁江,12-01 08:00,62.13,1040,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,金鸡（二）,12-01 08:00,27.24,81.0,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html
+zjhy_daily,2026-12-01,高要,12-01 08:00,0.79,-1270,2026-12-01 14:46:07,https://zjhy.mot.gov.cn/zhuhangsj/shuiqingxx/202612/t20261201_4229022.html

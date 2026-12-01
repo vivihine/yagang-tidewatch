@@ -361,3 +361,12 @@
 2026-12-01 07:41:41,daily,typhoon,ok,35,1.5,
 2026-12-01 07:41:41,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
 2026-12-01 07:41:41,snapshot,snapshot,ok,0,,snapshot already refreshed today
+2026-12-01 14:45:35,daily,gz_tide,ok,360,4.2,
+2026-12-01 14:45:36,daily,gz_highlow,ok,48,1.9,
+2026-12-01 14:45:58,daily,t148,ok,0,21.3,
+2026-12-01 14:46:07,daily,zjhy,ok,15,9.7,
+2026-12-01 14:46:08,daily,weather,ok,216,0.2,
+2026-12-01 14:46:09,daily,glofas,ok,28,1.2,
+2026-12-01 14:46:10,daily,typhoon,ok,35,1.1,
+2026-12-01 14:46:10,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
+2026-12-01 14:46:10,snapshot,snapshot,ok,0,,snapshot already refreshed today
