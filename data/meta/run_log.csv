@@ -372,3 +372,11 @@
 2026-12-01 14:46:10,snapshot,snapshot,ok,0,,snapshot already refreshed today
 2026-12-01 18:45:26,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
 2026-12-01 18:45:26,snapshot,snapshot,ok,0,,snapshot already refreshed today
+2026-12-02 11:36:13,daily,gz_tide,ok,360,5.2,
+2026-12-02 11:36:15,daily,gz_highlow,ok,48,1.8,
+2026-12-02 11:36:41,daily,t148,ok,28,26.1,
+2026-12-02 11:36:49,daily,zjhy,ok,15,8.4,
+2026-12-02 11:36:50,daily,weather,ok,216,0.2,
+2026-12-02 11:36:51,daily,glofas,ok,28,1.3,
+2026-12-02 11:36:52,daily,typhoon,ok,35,1.1,
+2026-12-02 11:36:52,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
