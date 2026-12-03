@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-02",
-  "run_at": "2026-12-02 14:46:16",
+  "date": "2026-12-03",
+  "run_at": "2026-12-03 14:48:16",
   "task": "daily",
-  "status": "ok",
+  "status": "error",
   "results": {
     "gz_tide": {
-      "status": "ok",
-      "rows": 360,
-      "message": ""
+      "status": "error",
+      "rows": 0,
+      "message": "GZ079: no data rows parsed; GZ080: no data rows parsed; GZ083: no data rows parsed; GZ082: no data rows parsed; GZ074: n"
     },
     "gz_highlow": {
       "status": "ok",
@@ -22,11 +22,11 @@
     "zjhy": {
       "status": "ok",
       "rows": 0,
-      "message": ""
+      "message": "no new dates"
     },
     "weather": {
       "status": "ok",
-      "rows": 216,
+      "rows": 0,
       "message": ""
     },
     "glofas": {
