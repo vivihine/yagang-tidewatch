@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "run_at": "2026-12-04 23:25:34",
+  "date": "2026-12-05",
+  "run_at": "2026-12-05 03:28:19",
   "task": "daily",
   "status": "error",
   "results": {
@@ -22,7 +22,7 @@
     "zjhy": {
       "status": "ok",
       "rows": 0,
-      "message": "no new dates"
+      "message": ""
     },
     "weather": {
       "status": "ok",
