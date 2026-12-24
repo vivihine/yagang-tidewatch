@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "run_at": "2026-12-24 22:25:11",
+  "date": "2026-12-25",
+  "run_at": "2026-12-25 01:28:31",
   "task": "daily",
   "status": "error",
   "results": {
@@ -22,12 +22,12 @@
     "zjhy": {
       "status": "ok",
       "rows": 0,
-      "message": "no new dates"
+      "message": ""
     },
     "weather": {
-      "status": "ok",
+      "status": "error",
       "rows": 0,
-      "message": ""
+      "message": "'hourly'"
     },
     "glofas": {
       "status": "ok",
