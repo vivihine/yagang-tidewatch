@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "run_at": "2026-12-27 14:48:24",
+  "run_at": "2026-12-27 19:05:13",
   "task": "daily",
   "status": "error",
   "results": {
@@ -26,7 +26,7 @@
     },
     "weather": {
       "status": "ok",
-      "rows": 0,
+      "rows": 216,
       "message": ""
     },
     "glofas": {
