@@ -54,6 +54,8 @@ jobs:
           python-version: "3.12"
 
       - name: Run tidewatch
+        id: fetch
+        continue-on-error: true
         env:
           PYTHONPATH: src
         run: |
@@ -84,7 +86,7 @@ jobs:
           fi
 
       - name: Record failure
-        if: failure()
+        if: steps.fetch.outcome == 'failure'
         env:
           PYTHONPATH: src
           GITHUB_RUN_ID: ${{ github.run_id }}
@@ -98,10 +100,14 @@ jobs:
           if [ -n "$(git status --porcelain data)" ]; then
             git add data
             git commit -m "health: failure $(date -u +%Y-%m-%dT%H:%MZ)"
-            git push || true
+            if ! git push; then
+              git pull --rebase origin main
+              git push
+            fi
           fi
 
       - name: Commit data, archive and dashboard
+        if: always()
         run: |
           git config user.name "tidewatch-bot"
           git config user.email "tidewatch-bot@users.noreply.github.com"
@@ -114,3 +120,10 @@ jobs:
               git push
             fi
           fi
+
+      # 保证“单个数据源失败”时：其他源的数据仍会被提交，但本次运行仍标记为失败并发出通知。
+      - name: Fail job if fetch failed
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "抓取失败：已尽量提交其他数据源；详情见 data/meta/run_log.csv 与 Actions 日志"
+          exit 1
