@@ -28,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: tidewatch
@@ -121,9 +122,21 @@ jobs:
             fi
           fi
 
-      # 保证“单个数据源失败”时：其他源的数据仍会被提交，但本次运行仍标记为失败并发出通知。
-      - name: Fail job if fetch failed
-        if: steps.fetch.outcome == 'failure'
-        run: |
-          echo "抓取失败：已尽量提交其他数据源；详情见 data/meta/run_log.csv 与 Actions 日志"
-          exit 1
+      # 详细告警（GitHub Issue，零配置；如配置 SMTP_* / ALERT_TO Secrets 则同时发邮件）。
+      # 抓取失败不再让 workflow 变红，因此不会触发 GitHub 的“通用失败邮件”；
+      # 但会创建/更新 Issue（已 @ 管理员）并在恢复后自动关闭。
+      - name: Notify failure or recovery
+        if: always() && steps.fetch.outcome != 'skipped'
+        env:
+          PYTHONPATH: src
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          ADMIN_EMAIL: ${{ secrets.ADMIN_EMAIL }}
+        run: python -m tidewatch --task notify || true
