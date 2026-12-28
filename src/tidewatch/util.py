@@ -36,7 +36,7 @@ def _decode(raw: bytes) -> str:
 
 
 def _curl_get(url: str, timeout: int) -> bytes:
-    cmd = ["curl", "-sS", "-L", "-k", "--http1.1", "--tlsv1.2",
+    cmd = ["curl", "-fsS", "-L", "-k", "--http1.1", "--tlsv1.2",
            "--max-time", str(timeout), "-A", UA, url]
     res = subprocess.run(cmd, capture_output=True, timeout=timeout + 15)
     if res.returncode != 0 or not res.stdout:
