@@ -37,6 +37,18 @@
   这样可避免 GitHub 自带定时延迟到**凌晨**的运行把“今天”误标为已完成，导致 14:45 主任务被跳过。
 - 看板顶部的“数据更新”时间 = 最近一次**真正抓取成功**的时间；被跳过的运行只写 `run_log`，不会更新它，所以偶尔会看到“00:27”这类时间（来自 GitHub 延迟运行）。
 
+## 失败告警与数据缺口
+
+- **抓取失败不再触发 GitHub 的通用失败邮件**：workflow 会保持成功；失败时自动创建/更新一个详细的 GitHub Issue
+  （标题含失败源，正文列出每个源的状态/行数/错误、运行链接、看板链接），已 @vivihine 并指派；恢复后自动评论并关闭。
+  只有 Action 基础设施失败（checkout/提交/push 等）才仍由 GitHub 发通用失败邮件。
+- **可选邮件**：在仓库 Settings → Secrets and variables → Actions 配置 `SMTP_HOST`、`SMTP_PORT`、`SMTP_USER`、
+  `SMTP_PASS`、`SMTP_FROM`、`ALERT_TO`（多个收件人用逗号分隔；也可复用 rainwatch 的 `ADMIN_EMAIL`）后，每次重大失败会额外发送详细邮件（与 Issue 同步）。
+  非必需源（zjhy/weather/glofas/typhoon）的 `partial` 不会触发告警，只在看板和日志中显示。
+- **已知缺口**：2026-12-06～2026-12-27 的 `gz_tide` 缺失（g.hyyb 改页导致；该源仅提供滚动 72h，无法补历史）。
+  其他源已核对：`gz_highlow`、`t148`、`weather`、`glofas` 12 月齐全；`zjhy` 缺 12-09、12-10 两个工作日（已尝试补抓，视源站是否还有存档）。
+  该缺口不影响 T148 天文潮、珠航局实测水情等已有数据的使用。
+
 ## 目录结构
 
 ```
@@ -48,7 +60,7 @@ yagang-tidewatch/
 ├─ .env.example                # 部署用 token 模板（.env.local 不入库）
 ├─ src/tidewatch/
 │  ├─ __main__.py              # daily / backfill / record-failure
-│  ├─ config.py  util.py  store.py  health.py
+│  ├─ config.py  util.py  store.py  health.py  notify.py
 │  ├─ render.py                # 生成 docs 看板
 │  └─ sources/                 # gz_tide, gz_highlow, t148, zjhy, weather, glofas, typhoon
 ├─ tools/github_deploy.py      # 用 GitHub API 建仓/上传（本机无需 git）
