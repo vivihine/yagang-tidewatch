@@ -16,7 +16,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import archive, health
+from . import archive, health, notify
 from .config import load_config, source_cfg
 from .render import render
 from .sources import glofas, gz_highlow, gz_tide, t148, typhoon, weather, zjhy
@@ -167,7 +167,7 @@ def backfill(cfg: dict, task: str, start: str, end: str) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description="鸦岗断面潮位/水位数据采集（tidewatch）")
     ap.add_argument("--task", default="daily",
-                    choices=["daily", "backfill_t148", "backfill_zjhy", "archive", "snapshot"])
+                    choices=["daily", "backfill_t148", "backfill_zjhy", "archive", "snapshot", "notify"])
     ap.add_argument("--start", default="")
     ap.add_argument("--end", default="")
     ap.add_argument("--force", action="store_true", help="忽略今天已成功检查，强制重跑/强制刷新快照")
@@ -199,6 +199,9 @@ def main() -> int:
                     "duration_s": "", "message": res["message"][:200]})
         log(f"== snapshot: {res['status']} rows={res['rows']} {res['message']}")
         return 0 if res["status"] != "error" else 1
+    if args.task == "notify":
+        res = notify.run(cfg, ROOT, log)
+        return 0
     if not args.start or not args.end:
         log("backfill 需要 --start 和 --end（YYYY-MM-DD）")
         return 2
