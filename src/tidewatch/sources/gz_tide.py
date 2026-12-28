@@ -10,9 +10,10 @@ from ..config import source_cfg
 from ..util import http_get, now_cn, safe_int, table_rows
 from ..store import append_monthly
 
+# 2026-12 起 g.hyyb 把站点预报页从 station_points_form.php 改名为 station_points_form_warning.php
 FORM = (
     "http://g.hyyb.org/systems/HyybTyhoonStormsurge/OperationalForecast/Tide/"
-    "station_points_form.php?dykedem=335&sserial={sserial}&station={station}"
+    "station_points_form_warning.php?dykedem=335&sserial={sserial}&station={station}"
     "&stationc={stationc}&zj={zj}&warning={warning}&tide_file=gz"
 )
 
