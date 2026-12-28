@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from tidewatch.archive import _month_of_file, _shift_month  # noqa: E402
 from tidewatch.config import load_config, source_cfg  # noqa: E402
+from tidewatch.notify import compose, major_failed  # noqa: E402
 from tidewatch.sources.gz_tide import parse_rows as parse_gz  # noqa: E402
 from tidewatch.sources.typhoon import parse_typhoon_listp  # noqa: E402
 from tidewatch.sources.zjhy import parse_article  # noqa: E402
@@ -101,6 +102,22 @@ class TestSkipLogic(unittest.TestCase):
         self.assertTrue(is_after_cutoff("2026-11-17 14:30:00", "14:30"))
         self.assertTrue(is_after_cutoff("2026-11-17 18:45:00", "14:30"))
         self.assertFalse(is_after_cutoff("", "14:30"))
+
+
+class TestNotify(unittest.TestCase):
+    def test_major_failed(self):
+        self.assertTrue(major_failed({"status": "error", "results": {"gz_tide": {"status": "error"}}}))
+        self.assertTrue(major_failed({"status": "partial", "results": {"gz_tide": {"status": "partial"}}}))
+        self.assertFalse(major_failed({"status": "partial", "results": {"zjhy": {"status": "partial"}, "gz_tide": {"status": "ok"}}}))
+        self.assertFalse(major_failed({"status": "ok", "results": {"gz_tide": {"status": "ok"}}}))
+
+    def test_compose(self):
+        cfg = {"general": {"repo_url": "https://github.com/x/y", "dashboard_url": "https://x.github.io/y/"}}
+        last = {"date": "2026-12-28", "run_at": "2026-12-28 19:00:00", "status": "error",
+                "results": {"gz_tide": {"status": "error", "rows": 0, "message": "404"}}}
+        title, body = compose(cfg, last)
+        self.assertIn("gz_tide", title)
+        self.assertIn("404", body)
 
 
 class TestArchive(unittest.TestCase):
