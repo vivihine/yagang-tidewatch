@@ -2040,3 +2040,11 @@
 2026-12-29 01:16:53,daily,glofas,ok,28,0.8,
 2026-12-29 01:16:53,daily,typhoon,ok,35,0.9,
 2026-12-29 01:16:53,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
+2026-12-29 05:07:19,daily,gz_tide,ok,360,5.8,
+2026-12-29 05:07:22,daily,gz_highlow,ok,48,2.2,
+2026-12-29 05:07:55,daily,t148,ok,0,32.8,
+2026-12-29 05:07:59,daily,zjhy,ok,0,4.5,
+2026-12-29 05:07:59,daily,weather,ok,216,0.4,
+2026-12-29 05:08:00,daily,glofas,ok,28,1.0,
+2026-12-29 05:08:02,daily,typhoon,ok,35,1.2,
+2026-12-29 05:08:02,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
