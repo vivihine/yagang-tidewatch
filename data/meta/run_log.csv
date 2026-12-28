@@ -1990,3 +1990,19 @@
 2026-12-28 01:08:28,daily,glofas,ok,28,0.8,
 2026-12-28 01:08:29,daily,typhoon,ok,35,1.1,
 2026-12-28 01:08:29,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
+2026-12-28 14:45:40,daily,gz_tide,error,0,6.8,GZ079: no data rows parsed; GZ080: no data rows parsed; GZ083: no data rows parsed; GZ082: no data rows parsed; GZ074: no data rows parsed
+2026-12-28 14:45:42,daily,gz_highlow,ok,48,2.0,
+2026-12-28 14:46:28,daily,t148,ok,0,46.1,
+2026-12-28 14:46:33,daily,zjhy,ok,15,5.3,
+2026-12-28 14:46:34,daily,weather,ok,216,0.5,
+2026-12-28 14:46:35,daily,glofas,ok,28,1.0,
+2026-12-28 14:46:36,daily,typhoon,ok,35,1.0,
+2026-12-28 14:46:36,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
+2026-12-28 14:47:43,daily,gz_tide,error,0,6.1,GZ079: no data rows parsed; GZ080: no data rows parsed; GZ083: no data rows parsed; GZ082: no data rows parsed; GZ074: no data rows parsed
+2026-12-28 14:47:44,daily,gz_highlow,ok,48,1.5,
+2026-12-28 14:48:11,daily,t148,ok,0,27.3,
+2026-12-28 14:48:16,daily,zjhy,ok,0,4.3,
+2026-12-28 14:48:16,daily,weather,ok,0,0.3,
+2026-12-28 14:48:17,daily,glofas,ok,28,1.0,
+2026-12-28 14:48:18,daily,typhoon,ok,35,1.0,
+2026-12-28 14:48:18,archive,archive,ok,0,,"archived 0 files, deleted 0 raw files"
