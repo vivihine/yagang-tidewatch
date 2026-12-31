@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "run_at": "2026-12-31 14:46:42",
+  "date": "2027-01-01",
+  "run_at": "2027-01-01 02:09:41",
   "task": "daily",
   "status": "ok",
   "results": {
@@ -16,12 +16,12 @@
     },
     "t148": {
       "status": "ok",
-      "rows": 0,
+      "rows": 28,
       "message": ""
     },
     "zjhy": {
       "status": "ok",
-      "rows": 15,
+      "rows": 0,
       "message": ""
     },
     "weather": {
@@ -41,8 +41,13 @@
     },
     "archive": {
       "status": "ok",
-      "rows": 0,
-      "message": "archived 0 files, deleted 0 raw files"
+      "rows": 24,
+      "message": "archived 24 files, deleted 24 raw files"
+    },
+    "snapshot": {
+      "status": "ok",
+      "rows": 50,
+      "message": "snapshot tidewatch_latest.zip (615.6 KB)"
     }
   }
 }

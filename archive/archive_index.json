@@ -1,11 +1,10 @@
 {
-  "snapshot": {
-    "zip": "tidewatch_latest.zip",
-    "date": "2026-12-01",
-    "size_bytes": 341316,
-    "sha256": "055f402771273e67a4431ff7c12e96114539ba431ccd2e2670c4f7a5ff4caf13",
-    "file_count": 35,
-    "total_rows": 28119,
+  "2026": {
+    "zip": "tidewatch_2026.zip",
+    "size_bytes": 288887,
+    "sha256": "c79b0730f50e2e1bf37490c5d1ee53fed82fbe676663b91df4a1c5676397e497",
+    "file_count": 24,
+    "total_rows": 23993,
     "datasets": [
       "glofas",
       "gz_highlow",
@@ -16,9 +15,30 @@
       "zjhy"
     ],
     "months": [
-      "2026-11",
-      "2026-12"
+      "2026-11"
     ],
-    "updated_at": "2026-12-01 03:45:49"
+    "updated_at": "2027-01-01 02:09:41"
+  },
+  "snapshot": {
+    "zip": "tidewatch_latest.zip",
+    "date": "2027-01-01",
+    "size_bytes": 630343,
+    "sha256": "45fc4df0b7fce4526db3e6a2b9129bf25e42c21cc1cba8d96c9a7e4f4f4378f4",
+    "file_count": 50,
+    "total_rows": 61312,
+    "datasets": [
+      "glofas",
+      "gz_highlow",
+      "gz_tide",
+      "t148",
+      "typhoon",
+      "weather",
+      "zjhy"
+    ],
+    "months": [
+      "2026-12",
+      "2027-01"
+    ],
+    "updated_at": "2027-01-01 02:09:41"
   }
 }
