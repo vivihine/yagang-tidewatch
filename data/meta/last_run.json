@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "run_at": "2027-01-01 14:46:36",
+  "date": "2027-01-02",
+  "run_at": "2027-01-02 02:30:18",
   "task": "daily",
   "status": "ok",
   "results": {
@@ -16,7 +16,7 @@
     },
     "t148": {
       "status": "ok",
-      "rows": 0,
+      "rows": 28,
       "message": ""
     },
     "zjhy": {
@@ -43,11 +43,6 @@
       "status": "ok",
       "rows": 0,
       "message": "archived 0 files, deleted 0 raw files"
-    },
-    "snapshot": {
-      "status": "ok",
-      "rows": 0,
-      "message": "snapshot already refreshed today"
     }
   }
 }
